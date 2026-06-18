@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bouncy Studio Portfolio</title>
+    <meta
+      name="description"
+      content="A portfolio landing page for a creative designer."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Bouncy Studio home">
+        <span class="brand-mark">B</span>
+        <span>Chandru portfolio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Designer, video editor, Beginner devoloper</p>
+          <h1 id="heroTitle">turning ideas into clean interfaces.</h1>
+          <p class="hero-text">
+           i desing simple user interfaces and creating engaging visually appealing digital experiences.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#work">View work</a>
+            <a class="button button-secondary" href="#contact">Start a project</a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Featured portfolio preview">
+          <img class="hero-image" src="./assets/hero-bouncy-studio.png" alt="Colorful abstract portfolio collage" />
+          <div class="float-note note-one">Brand sprints</div>
+          <div class="float-note note-two">Playful UX</div>
+          <div class="float-note note-three">Motion-ready</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Creative services">
+        <span>After Effects</span>
+        <span>Web Desinging</span>
+        <span>Canva</span>
+        <span>Illustration</span>
+        <span>Premiere Pro</span>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="workTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="workTitle">Bright systems with useful edges.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="./assets/project-sprout.png" alt="Abstract green and pink brand preview" />
+            <div>
+              <p class="project-type">Brand + web</p>
+              <h3>Sprout Market</h3>
+              <p>A friendly launch system for a local food collective.</p>
+            </div>
+          </article>
+
+          <article class="project-card featured">
+            <img src="./assets/project-looplab.png" alt="Abstract blue and yellow product preview" />
+            <div>
+              <p class="project-type">Product design</p>
+              <h3>LoopLab</h3>
+              <p>A collaboration dashboard with clearer handoffs and livelier status cues.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="./assets/project-popkit.png" alt="Abstract red and purple campaign preview" />
+            <div>
+              <p class="project-type">Campaign</p>
+              <h3>PopKit</h3>
+              <p>A modular visual kit for a creator tool that wanted more spark.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="aboutTitle">
+        <div class="about-copy">
+          <p class="eyebrow">How I work</p>
+          <h2 id="aboutTitle">Play first. Edit hard. Ship clean.</h2>
+          <p>
+            The best work feels loose without being careless. I start with strong visual
+            energy, then tune hierarchy, responsiveness, and interaction until it feels
+            easy to use.
+          </p>
+        </div>
+        <div class="stats" aria-label="Portfolio highlights">
+          <div>
+            <strong>42</strong>
+            <span>launches shaped</span>
+          </div>
+          <div>
+            <strong>6</strong>
+            <span>years of design craft</span>
+          </div>
+          <div>
+            <strong>3x</strong>
+            <span>more memorable first screens</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+        <div>
+          <p class="eyebrow">Open for bright ideas</p>
+          <h2 id="contactTitle">Got a thing that needs more creativity?</h2>
+        </div>
+        <form class="contact-form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Your name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Project vibe</span>
+            <textarea name="message" rows="4" placeholder="Tell me what you're making"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send note</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Chandru portfolio</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
